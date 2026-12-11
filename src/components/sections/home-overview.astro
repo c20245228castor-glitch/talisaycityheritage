@@ -1,0 +1,65 @@
+---
+import Card from "./card.astro";
+
+const highlights = [
+  {
+    title: "The Ruins",
+    category: "Heritage landmark",
+    description: "An evocative mansion in Negros, often called the Taj Mahal of the Philippines.",
+    image: "/images/landmarks/the-ruins.jpg",
+    imageAlt: "The Ruins mansion in Talisay City, Negros Occidental",
+    label: "History, held in stone",
+  },
+  {
+    title: "San Nicolas Parish",
+    category: "Sacred heritage",
+    description: "A place of worship at the heart of local faith and community life.",
+    image: "/images/landmarks/san-nicolas-parish.jpg",
+    imageAlt: "San Nicolas de Tolentino Parish in Talisay City",
+    label: "A living tradition",
+  },
+  {
+    title: "Campuestohan Highlands",
+    category: "Highland escape",
+    description: "Cooler air, open views, and a playful mountain-side adventure.",
+    image: "/images/landmarks/campuestohan-resort.webp",
+    imageAlt: "Aerial view of Campuestohan Highland Resort",
+    label: "Up in the hills",
+  },
+];
+---
+
+<section class="home-overview">
+  <div>
+    <p class="section-kicker">The Minuluan story</p>
+    <h2>A city shaped by memory, made alive by its people.</h2>
+  </div>
+  <div class="overview-copy">
+    <p>
+      Talisay City sits just north of Bacolod, where the old sugarlandia era meets the green slopes of
+      Mount Marapara. Its landscapes are only part of the story: here, family histories, faith, food,
+      and celebration give every visit its own rhythm.
+    </p>
+    <p>
+      This guide brings together the landmarks and traditions that make Talisay worth lingering in —
+      whether you have a day to explore or a festival to celebrate.
+    </p>
+    <a class="text-link" href="/landmarks/">Get to know the city <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<section class="featured-section">
+  <div class="section-shell">
+    <div class="section-heading">
+      <div>
+        <p class="section-kicker">Places with a story</p>
+        <h2>Three ways into Talisay</h2>
+      </div>
+      <p>From a storied mansion to a hillside escape, begin with the places that stay with you.</p>
+    </div>
+    <div class="feature-grid">
+      {highlights.map((place) => <Card {...place} href="/landmarks/" />)}
+    </div>
+    <a class="text-link" href="/landmarks/">See all landmarks <span aria-hidden="true">→</span></a>
+  </div>
+</section>

@@ -1,0 +1,31 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHero from "../components/sections/page-hero.astro";
+import LandmarkGrid from "../components/sections/landmark-grid.astro";
+---
+
+<BaseLayout
+  title="Heritage & Landmarks | The Ruins & Minuluan Cultural Guide"
+  description="Explore The Ruins, San Nicolas de Tolentino Parish, Campuestohan Highlands, and more Talisay City heritage landmarks."
+>
+  <PageHero
+    eyebrow="Heritage & landmarks"
+    title="Places that"
+    highlight="remember."
+    description="Walk among old Negros stories, find a quiet moment of faith, and take the scenic road into the highlands."
+    image="/images/landmarks/the-ruins.jpg"
+  />
+  <section class="page-content">
+    <div class="section-heading">
+      <div>
+        <p class="section-kicker">Six reasons to explore</p>
+        <h2>A closer look at the places that shape Talisay.</h2>
+      </div>
+      <p>
+        Each stop offers a different perspective on the city — from its heritage
+        to its highland horizons.
+      </p>
+    </div>
+    <LandmarkGrid />
+  </section>
+</BaseLayout>

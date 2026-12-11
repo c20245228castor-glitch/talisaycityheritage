@@ -1,0 +1,19 @@
+---
+interface Props {
+  eyebrow: string;
+  title: string;
+  highlight?: string;
+  description: string;
+  image: string;
+}
+
+const { eyebrow, title, highlight, description, image } = Astro.props;
+---
+
+<section class="page-hero" style={`--page-image: url("${image}")`}>
+  <div class="page-hero-content">
+    <p class="eyebrow reveal">{eyebrow}</p>
+    <h1 class="reveal">{title} {highlight && <em>{highlight}</em>}</h1>
+    <p class="hero-description reveal">{description}</p>
+  </div>
+</section>

@@ -1,0 +1,51 @@
+Image credits
+
+Wikimedia Commons photos are shared under the licenses below. Keep this credit
+file with the images and attribute the photographers if you redistribute them.
+
+The Ruins, Talisay City
+  File: The Ruins Talisay City Negros Occidental.jpg
+  Photographer: Grasyacabu
+  License: CC BY-SA 4.0
+  Source: https://commons.wikimedia.org/wiki/File:The_Ruins_Talisay_City_Negros_Occidental.jpg
+  Local copy: landmarks/the-ruins.jpg
+
+San Nicolas de Tolentino Parish, Talisay
+  Photographer: Patrickroque01
+  License: CC BY-SA 4.0
+  Source: https://commons.wikimedia.org/wiki/File:San_Nicolas_de_Tolentino_Parish_Talisay_(DS_Lizares,_Talisay,_Negros_Occidental;_10-30-2022).jpg
+  Local copy: landmarks/san-nicolas-parish.jpg
+
+Campuestohan Highland Resort
+  Source: User-provided image: excursion-campuestohan-highland-resort.webp
+  Local copy: landmarks/campuestohan-resort.webp
+
+Balay ni Tana Dicang
+  Photographer: Patrickroque01
+  License: CC BY-SA 4.0
+  Source: https://commons.wikimedia.org/wiki/File:Balay_ni_Tana_Dicang_(Rizal_Street,_Talisay,_Negros_Occidental;_10-30-2022).jpg
+  Local copy: landmarks/balay-ni-tana-dicang.jpg
+
+Sugarcane farm in Talisay
+  Photographer: Ralff Nestor Nacor
+  License: CC BY-SA 4.0
+  Source: https://commons.wikimedia.org/wiki/File:Sugarcane_farm_in_Talisay,_Negros_Occidental,_Sep_2026.jpg
+  Local copy: landmarks/minuluan-heritage.jpg
+
+Magikland Ferris wheel
+  Photographer: Haroldok
+  License: CC BY-SA 4.0
+  Source: https://commons.wikimedia.org/wiki/File:Silay_Eye_Magikland_Cultural_Zone.jpg
+  Local copy: landmarks/magikland.jpg
+
+Minuluan Festival image
+  Source: User-provided image, minuluan-1.jpg
+  Local copy: festivals/minuluan-festival.jpg
+
+Panaad sa Negros image
+  Source: User-provided image, Panaad-sa-Negros-launch-768x484.jpg
+  Local copy: festivals/panaad-sa-negros.jpg
+
+Talisay City landscape
+  Source: User-provided image, talisay-city-landscape.webp
+  Local copy: hero/talisay-city-landscape.webp

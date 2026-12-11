@@ -1,0 +1,24 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHero from "../components/sections/page-hero.astro";
+import VisitorGuide from "../components/sections/visitor-guide.astro";
+import ContactForm from "../components/sections/contact-form.astro";
+---
+
+<BaseLayout
+  title="Visitor Guide | The Ruins & Minuluan Cultural Guide"
+  description="Practical visitor tips and travel etiquette for exploring Talisay City, Negros Occidental."
+>
+  <PageHero
+    eyebrow="Visitor guide"
+    title="A good visit"
+    highlight="starts here."
+    description="A few thoughtful tips for getting around, finding your rhythm, and experiencing Talisay with care."
+    image="/images/hero/talisay-city-landscape.webp"
+  />
+  <section class="page-content">
+    <VisitorGuide>
+      <ContactForm />
+    </VisitorGuide>
+  </section>
+</BaseLayout>

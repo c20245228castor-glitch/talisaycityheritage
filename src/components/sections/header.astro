@@ -1,0 +1,47 @@
+---
+interface Props {
+  pathname: string;
+}
+
+const { pathname } = Astro.props;
+const links = [
+  { href: "/", label: "Discover" },
+  { href: "/landmarks/", label: "Landmarks" },
+  { href: "/festivals/", label: "Festivals" },
+  { href: "/visit/", label: "Visitor guide" },
+];
+---
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="wordmark" href="/" aria-label="The Ruins and Minuluan Cultural Guide home">
+      <span class="wordmark-mark" aria-hidden="true">T</span>
+      <span class="wordmark-copy">
+        <strong>Talisay, Negros</strong>
+        <small>The Ruins &amp; Minuluan guide</small>
+      </span>
+    </a>
+    <nav class="main-nav" id="primary-navigation" aria-label="Main navigation">
+      {links.map(({ href, label }) => (
+        <a href={href} aria-current={pathname === href ? "page" : undefined}>{label}</a>
+      ))}
+    </nav>
+    <a class="header-cta" href="/visit/">Plan your visit <span aria-hidden="true">↗</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+      <span aria-hidden="true"></span>
+    </button>
+  </div>
+</header>
+
+<script>
+  const toggle = document.querySelector<HTMLButtonElement>(".menu-toggle");
+  const navigation = document.querySelector<HTMLElement>("#primary-navigation");
+
+  toggle?.addEventListener("click", () => {
+    if (!navigation) return;
+    const isOpen = navigation.dataset.open === "true";
+    navigation.dataset.open = String(!isOpen);
+    toggle.setAttribute("aria-expanded", String(!isOpen));
+    toggle.setAttribute("aria-label", isOpen ? "Open navigation menu" : "Close navigation menu");
+  });
+</script>

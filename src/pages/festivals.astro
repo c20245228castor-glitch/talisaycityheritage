@@ -1,0 +1,40 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHero from "../components/sections/page-hero.astro";
+import FestivalsList from "../components/sections/festivals-list.astro";
+---
+
+<BaseLayout
+  title="Festivals & Cultural Calendar | The Ruins & Minuluan Cultural Guide"
+  description="Discover Minuluan Festival, Pasidungog, and other Talisay City celebrations and community traditions."
+>
+  <PageHero
+    eyebrow="Festivals & cultural calendar"
+    title="The city comes"
+    highlight="together."
+    description="From the pulse of Minuluan Festival to heartfelt community tributes, discover the traditions that bring Talisay to life."
+    image="/images/festivals/panaad-sa-negros.jpg"
+  />
+  <section class="page-content">
+    <div class="section-heading">
+      <div>
+        <p class="section-kicker">A calendar of culture</p>
+        <h2>Celebrations rooted in place and people.</h2>
+      </div>
+      <p>
+        These recurring celebrations may have changing programs and dates. Check
+        current local announcements before making plans.
+      </p>
+    </div>
+    <FestivalsList />
+    <aside class="festival-note">
+      <h2>Good to know</h2>
+      <p>
+        Festival schedules, procession routes, and public programs can change
+        each year. Confirm dates with the Talisay City government or local
+        organizers before you travel. Arrive early for public events, respect
+        procession areas, and ask before photographing performers or attendees.
+      </p>
+    </aside>
+  </section>
+</BaseLayout>

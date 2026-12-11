@@ -1,0 +1,67 @@
+---
+import Card from "./card.astro";
+
+const landmarks = [
+  {
+    title: "The Ruins (Lacson Mansion)",
+    category: "Heritage landmark",
+    description:
+      "The romantic remains of the Lacson family home — a landmark closely tied to Negros’ sugarlandia past.",
+    image: "/images/landmarks/the-ruins.jpg",
+    imageAlt:
+      "The Ruins mansion in Talisay City, Negros Occidental",
+    label: "Heritage",
+  },
+  {
+    title: "San Nicolas de Tolentino Parish",
+    category: "Sacred heritage",
+    description:
+      "A cherished parish where devotion and neighborhood life meet in the center of the city.",
+    image: "/images/landmarks/san-nicolas-parish.jpg",
+    imageAlt: "San Nicolas de Tolentino Parish in Talisay City",
+    label: "Faith & community",
+  },
+  {
+    title: "Campuestohan Highlands",
+    category: "Nature & adventure",
+    description:
+      "A breezy mountain retreat known for its broad views, family attractions, and cooler highland air.",
+    image: "/images/landmarks/campuestohan-resort.webp",
+    imageAlt: "Aerial view of Campuestohan Highland Resort",
+    label: "Highlands",
+  },
+  {
+    title: "Balay ni Tana Dicang",
+    category: "Ancestral home",
+    description:
+      "A preserved ancestral house that offers a glimpse into family life and the heritage of old Talisay.",
+    image: "/images/landmarks/balay-ni-tana-dicang.jpg",
+    imageAlt: "Traditional timber and stone heritage home",
+    label: "Living history",
+  },
+  {
+    title: "Minuluan heritage sites",
+    category: "Local history",
+    description:
+      "Discover the stories behind Talisay’s earlier name and the places that keep local memory close.",
+    image: "/images/festivals/minuluan-festival.jpg",
+    imageAlt: "Minuluan Festival dancers performing in colorful costumes",
+    label: "City stories",
+  },
+  {
+    title: "Magikland",
+    category: "Family attraction",
+    description:
+      "A lively theme park stop for families looking to add rides and playful moments to their Talisay visit.",
+    image: "/images/landmarks/magikland.jpg",
+    imageAlt: "Ferris wheel ride at Magikland",
+    label: "Family fun",
+  },
+];
+---
+
+<div class="landmark-grid">
+  {landmarks.map((place) => (
+    <Card {...place} href="/visit/" />
+  ))}
+</div>

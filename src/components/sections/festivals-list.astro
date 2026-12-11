@@ -1,0 +1,37 @@
+---
+const events = [
+  {
+    name: "Minuluan Festival",
+    type: "Culture & city pride",
+    description: "A signature celebration inspired by Talisay’s heritage and the story of Minuluan, bringing the community together through performances and festivities.",
+  },
+  {
+    name: "Pasidungog",
+    type: "Community tribute",
+    description: "A time for recognition and gratitude, celebrating local people, achievements, and the shared spirit of the city.",
+  },
+  {
+    name: "Feast of San Nicolas de Tolentino",
+    type: "Faith & tradition",
+    description: "A meaningful parish celebration rooted in devotion, with worship and community gatherings at San Nicolas de Tolentino Parish.",
+  },
+  {
+    name: "Talisay Charter anniversary",
+    type: "City celebration",
+    description: "A civic moment to reflect on Talisay’s growth and celebrate the identity of the city and its residents.",
+  },
+];
+---
+
+<div class="event-list">
+  {events.map((event, index) => (
+    <article class="event-card reveal">
+      <span class="event-number">0{index + 1}</span>
+      <div>
+        <p class="section-kicker">{event.type}</p>
+        <h3>{event.name}</h3>
+        <p>{event.description}</p>
+      </div>
+    </article>
+  ))}
+</div>

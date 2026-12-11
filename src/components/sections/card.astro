@@ -1,0 +1,27 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  image: string;
+  imageAlt: string;
+  category: string;
+  href?: string;
+  label?: string;
+}
+
+const { title, description, image, imageAlt, category, href, label } = Astro.props;
+---
+
+<article class="feature-card reveal">
+  <a href={href ?? "/landmarks/"} aria-label={`Explore ${title}`}>
+    <div class="feature-image">
+      <img src={image} alt={imageAlt} loading="lazy" />
+      {label && <span class="image-label">{label}</span>}
+    </div>
+    <div class="feature-card-body">
+      <p>{category}</p>
+      <h3>{title}</h3>
+      <span>{description}</span>
+    </div>
+  </a>
+</article>
