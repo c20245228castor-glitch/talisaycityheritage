@@ -449,6 +449,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
   transition: border-color 180ms ease, background 180ms ease, transform 180ms ease;
 }
 .event-card:hover { transform: translateY(-2px); border-color: var(--coral); background: var(--sand); }
+:root[data-theme="dark"] .event-card { background: rgba(255, 255, 255, 0.045); }
+:root[data-theme="dark"] .event-card:hover { background: var(--sand-deep); }
 .event-number { color: var(--coral-dark); font-family: var(--serif); font-size: 26px; }
 .event-card h3 { margin: 1px 0 10px; color: var(--bronze); font-family: var(--serif); font-size: 24px; font-weight: 400; }
 .event-card p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.8; }
