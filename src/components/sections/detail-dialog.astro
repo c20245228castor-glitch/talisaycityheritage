@@ -1,0 +1,56 @@
+<dialog class="detail-dialog" id="detail-dialog" aria-labelledby="detail-dialog-title" aria-describedby="detail-dialog-description">
+  <div class="detail-dialog__panel">
+    <button class="detail-dialog__close" type="button" aria-label="Close details" data-detail-close>×</button>
+    <div class="detail-dialog__image">
+      <img src="" alt="" id="detail-dialog-image" />
+    </div>
+    <div class="detail-dialog__content">
+      <p class="section-kicker" id="detail-dialog-category"></p>
+      <h2 id="detail-dialog-title"></h2>
+      <p id="detail-dialog-description"></p>
+      <p class="detail-dialog__more" id="detail-dialog-more"></p>
+    </div>
+  </div>
+</dialog>
+
+<script>
+  const detailDialog = document.querySelector<HTMLDialogElement>("#detail-dialog");
+  const detailTitle = document.querySelector<HTMLElement>("#detail-dialog-title");
+  const detailCategory = document.querySelector<HTMLElement>("#detail-dialog-category");
+  const detailDescription = document.querySelector<HTMLElement>("#detail-dialog-description");
+  const detailMore = document.querySelector<HTMLElement>("#detail-dialog-more");
+  const detailImage = document.querySelector<HTMLImageElement>("#detail-dialog-image");
+
+  if (!detailDialog || !detailTitle || !detailCategory || !detailDescription || !detailMore || !detailImage) {
+    throw new Error("The landmark and festival detail dialog is missing required elements.");
+  }
+
+  document.addEventListener("click", (event) => {
+    if (!(event.target instanceof Element)) return;
+    const trigger = event.target.closest<HTMLElement>("[data-detail-title]");
+    if (!trigger) return;
+
+    event.preventDefault();
+    detailTitle.textContent = trigger.dataset.detailTitle ?? "";
+    detailCategory.textContent = trigger.dataset.detailCategory ?? "";
+    detailDescription.textContent = trigger.dataset.detailDescription ?? "";
+    detailMore.textContent = trigger.dataset.detailMore ?? "";
+    detailMore.hidden = !detailMore.textContent;
+    detailImage.src = trigger.dataset.detailImage ?? "";
+    detailImage.alt = trigger.dataset.detailImageAlt ?? "";
+    detailDialog.showModal();
+  });
+
+  detailDialog.addEventListener("click", (event) => {
+    if (event.target === detailDialog) detailDialog.close();
+  });
+
+  detailDialog.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && detailDialog.open) {
+      event.preventDefault();
+      detailDialog.close();
+    }
+  });
+
+  detailDialog.querySelector("[data-detail-close]")?.addEventListener("click", () => detailDialog.close());
+</script>

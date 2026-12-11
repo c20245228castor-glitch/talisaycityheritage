@@ -1,5 +1,9 @@
 Image credits
 
+Talisay Heritage logo
+  Source: User-provided image, logo.webp
+  Local copy: logo.webp
+
 Wikimedia Commons photos are shared under the licenses below. Keep this credit
 file with the images and attribute the photographers if you redistribute them.
 
@@ -45,6 +49,10 @@ Minuluan Festival image
 Panaad sa Negros image
   Source: User-provided image, Panaad-sa-Negros-launch-768x484.jpg
   Local copy: festivals/panaad-sa-negros.jpg
+
+Talisay City Hall
+  Source: User-provided image, Talisay-City-e1549647675603.jpg
+  Local copy: festivals/talisay-charter-anniversary.jpg
 
 Talisay City landscape
   Source: User-provided image, talisay-city-landscape.webp

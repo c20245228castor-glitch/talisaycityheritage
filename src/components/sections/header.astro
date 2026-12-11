@@ -15,7 +15,7 @@ const links = [
 <header class="site-header">
   <div class="header-inner">
     <a class="wordmark" href="/" aria-label="The Ruins and Minuluan Cultural Guide home">
-      <span class="wordmark-mark" aria-hidden="true">T</span>
+      <img class="wordmark-logo" src="/images/logo.webp" alt="" />
       <span class="wordmark-copy">
         <strong>Talisay, Negros</strong>
         <small>The Ruins &amp; Minuluan guide</small>
@@ -26,6 +26,10 @@ const links = [
         <a href={href} aria-current={pathname === href ? "page" : undefined}>{label}</a>
       ))}
     </nav>
+    <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
+      <span class="theme-toggle-icon" aria-hidden="true">☾</span>
+      <span>Dark mode</span>
+    </button>
     <a class="header-cta" href="/visit/">Plan your visit <span aria-hidden="true">↗</span></a>
     <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
       <span aria-hidden="true"></span>
@@ -36,6 +40,29 @@ const links = [
 <script>
   const toggle = document.querySelector<HTMLButtonElement>(".menu-toggle");
   const navigation = document.querySelector<HTMLElement>("#primary-navigation");
+  const themeToggle = document.querySelector<HTMLButtonElement>(".theme-toggle");
+  const themeIcon = themeToggle?.querySelector<HTMLElement>(".theme-toggle-icon");
+  const themeColor = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
+
+  const syncThemeToggle = () => {
+    const isDark = document.documentElement.dataset.theme === "dark";
+    themeToggle?.setAttribute("aria-pressed", String(isDark));
+    themeIcon?.replaceChildren(isDark ? "☀" : "☾");
+    themeColor?.setAttribute("content", isDark ? "#201a16" : "#f3ead7");
+  };
+
+  syncThemeToggle();
+  themeToggle?.addEventListener("click", () => {
+    const theme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    document.documentElement.dataset.theme = theme;
+    syncThemeToggle();
+
+    try {
+      localStorage.setItem("talisay-theme", theme);
+    } catch (error) {
+      console.error("Unable to save the color theme preference.", error);
+    }
+  });
 
   toggle?.addEventListener("click", () => {
     if (!navigation) return;

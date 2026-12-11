@@ -4,34 +4,56 @@ const events = [
     name: "Minuluan Festival",
     type: "Culture & city pride",
     description: "A signature celebration inspired by Talisay’s heritage and the story of Minuluan, bringing the community together through performances and festivities.",
+    details: "Inspired by Minuluan, the historic name associated with Talisay, the festival celebrates the city's heritage and community identity. Programs and schedules vary, so check official city announcements before planning a visit.",
+    image: "/images/festivals/minuluan-festival.jpg",
+    imageAlt: "Minuluan Festival dancers performing in colorful costumes",
   },
   {
     name: "Pasidungog",
     type: "Community tribute",
     description: "A time for recognition and gratitude, celebrating local people, achievements, and the shared spirit of the city.",
+    details: "Pasidungog is a time for recognition and gratitude, highlighting the people and contributions that strengthen the Talisay community. Event details and schedules may vary; check official local announcements for current information.",
+    image: "/images/festivals/panaad-sa-negros.jpg",
+    imageAlt: "A community festival in Negros Occidental",
   },
   {
     name: "Feast of San Nicolas de Tolentino",
     type: "Faith & tradition",
     description: "A meaningful parish celebration rooted in devotion, with worship and community gatherings at San Nicolas de Tolentino Parish.",
+    details: "The parish feast centers on worship and community gatherings at San Nicolas de Tolentino Parish. Visitors should be respectful during services and check with the parish for current dates and activities.",
+    image: "/images/landmarks/san-nicolas-parish.jpg",
+    imageAlt: "San Nicolas de Tolentino Parish in Talisay City",
   },
   {
     name: "Talisay Charter anniversary",
     type: "City celebration",
     description: "A civic moment to reflect on Talisay’s growth and celebrate the identity of the city and its residents.",
+    details: "The city charter anniversary is an opportunity to recognize Talisay's civic history and community. Activities and dates can change each year; refer to official city announcements for the current program.",
+    image: "/images/festivals/talisay-charter-anniversary.jpg",
+    imageAlt: "Talisay City Hall",
   },
 ];
 ---
 
 <div class="event-list">
   {events.map((event, index) => (
-    <article class="event-card reveal">
+    <a
+      class="event-card reveal"
+      href="/festivals/"
+      aria-haspopup="dialog"
+      data-detail-title={event.name}
+      data-detail-category={event.type}
+      data-detail-description={event.description}
+      data-detail-more={event.details}
+      data-detail-image={event.image}
+      data-detail-image-alt={event.imageAlt}
+    >
       <span class="event-number">0{index + 1}</span>
       <div>
         <p class="section-kicker">{event.type}</p>
         <h3>{event.name}</h3>
         <p>{event.description}</p>
       </div>
-    </article>
+    </a>
   ))}
 </div>
